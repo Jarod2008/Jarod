@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:Arial;text-align:center;margin-top:100px">
+
+<h2>Bienvenue monsieur</h2>
+<p>Entrez votre code de trader</p>
+
+<input id="code" placeholder="Code">
+<br><br>
+
+<button onclick="ok()">Valider</button>
+
+<p id="msg"></p>
+
+<script>
+function ok(){
+  if(code.value=="TRADER50"){
+    msg.innerHTML="🎉 Félicitations, -50% !";
+  }else{
+    msg.innerHTML="❌ Code incorrect";
+  }
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<body style="font-family:Arial;text-align:center;margin-top:100px">
